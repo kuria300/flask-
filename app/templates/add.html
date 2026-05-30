@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block title %} Dashboard {% endblock %}
+
+{% block content %}
+<section class="bg-black/80 flex items-center justify-center flex-1">
+  
+
+
+<form class="bg-white/80 w-[30%] mx-auto p-8 rounded-lg shadow-lg">
+
+  <!-- Product Name -->
+  <div class="mb-5">
+    <label for="product_name" class="block mb-2.5 text-sm font-medium text-heading">
+      Product Name
+    </label>
+    <input 
+      type="text" 
+      id="product_name" 
+      name="product_name"
+      class="rounded-md  bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow placeholder:text-body"
+      placeholder="e.g. iPhone 15"
+      required
+    />
+  </div>
+
+  <!-- Price -->
+  <div class="mb-5">
+    <label for="price" class="block mb-2.5 text-sm font-medium text-heading">
+      Price
+    </label>
+    <input 
+      type="number" 
+      id="price" 
+      name="price"
+      step="0.01"
+      class="rounded-md bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow placeholder:text-body"
+      placeholder="e.g. 999.99"
+      required
+    />
+  </div>
+
+  <!-- Barcode -->
+  <div class="mb-5">
+    <label for="barcode" class="block mb-2.5 text-sm font-medium text-heading">
+      Barcode
+    </label>
+    <input 
+      type="text" 
+      id="barcode" 
+      name="barcode"
+      class="rounded-md bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow placeholder:text-body"
+      placeholder="e.g. 1234567890123"
+      required
+    />
+  </div>
+
+  <!-- Description -->
+  <div class="mb-5">
+    <label for="description" class="block mb-2.5 text-sm font-medium text-heading">
+      Description
+    </label>
+    <textarea
+      id="description"
+      name="description"
+      rows="4"
+      class="rounded-md bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow placeholder:text-body"
+      placeholder="Enter product details..."
+      required
+    ></textarea>
+  </div>
+
+  <!-- Submit Button -->
+  <button 
+    type="submit" 
+    class="active:scale-95 transition-transform duration-300 rounded-full text-white bg-blue-400 hover:bg-blue-500 shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none w-full">
+    Add Product
+  </button>
+
+</form>
+
+
+
+</section>
+
+{% endblock %}

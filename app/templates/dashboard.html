@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %} Dashboard {% endblock %}
+
+{% block content %}
+<section class="section-container_table">
+    <div class="text-white/80">
+        <h1 class="text-3xl font-semibold leading-tight">Available items in the market</h1>
+        <p class="text-sm">click on more-info to know more about the product</P>
+    </div>
+    <div class="overflow-x-auto p-4">
+  <table class="w-full text-2xl text-gray-400 bg-gray-600 rounded-lg shadow-lg">
+    <thead class="text-xs uppercase bg-gray-700 text-gray-200">
+      <tr>
+        <th class="p-5 text-left">ID</th>
+        <th class="p-5 text-left">Name</th>
+        <th class="p-5 text-left">Barcode</th>
+        <th class="p-5 text-left">Price</th>
+        <th class="p-5 text-left">Description</th>
+        <th class="p-5 text-left">Options</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-gray-500">
+      {% for item in items %}
+      <tr class="bg-gray-600 hover:opacity-80">
+        <td class="p-5  whitespace-nowrap">{{ item.id }}</td>
+        <td class="p-5  whitespace-nowrap">{{ item.name }}</td>
+        <td class="p-5  whitespace-nowrap">{{ item.barcode }}</td>
+        <td class="p-3  whitespace-nowrap font-medium text-white">{{ item.price }}</td>
+        <td class="p-5">{{ item.description }}</td>
+        <td class="p-5  whitespace-nowrap">
+          <button class="px-4 py-2 bg-blue-600 text-white text-xl rounded-md mr-2 hover:bg-blue-700">more-info</button>
+          <button class="px-4 py-2 bg-green-600 text-white rounded-md text-xl hover:bg-green-700">Purchase</button>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+</section>
+{% endblock %}

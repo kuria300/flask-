@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base{
+    body {
+        @apply bg-white/80 min-h-dvh flex flex-col transition-colors duration-300 font-sans;
+    }
+}
+@layer components{
+    .header-container{
+        @apply bg-gray-700 dark:bg-gray-950 flex items-center justify-between flex-row gap-8;
+    }
+    .heading-1{
+        @apply text-white font-medium text-2xl p-3 pl-4;
+    }
+    .nav-container{
+        @apply flex-1;
+    }
+    .nav-container ul{
+        @apply flex gap-4 ml-8;
+    }
+    .nav-container ul li{
+        @apply text-xl text-gray-400 hover:text-gray-950
+    }
+   
+    .section-container_heading{
+        @apply w-full flex justify-center items-center flex-1;
+    }
+
+    .flash-container{
+        @apply w-full
+    }
+    .flash{
+        @apply p-4 rounded
+    }
+    .flash-success {
+       @apply bg-green-500 text-white
+     }
+
+    .flash-error {
+       @apply bg-red-500 text-white
+    }
+
+    /* table */
+    .section-container_table{
+        @apply bg-black/80 min-h-screen flex flex-col gap-6 items-center justify-start pt-14
+    }
+
+}
